@@ -29,7 +29,8 @@ This repository implements an end-to-end fixed-income interest-rate risk framewo
 1. **Install Python dependencies:**
    ```powershell
    pip install -r requirements.txt
-   2. **Run Python analytics scripts:**
+   ```
+2. **Run Python analytics scripts:**
    ```powershell
    python src_python/bond_pricing.py
    python src_python/portfolio_analytics.py
